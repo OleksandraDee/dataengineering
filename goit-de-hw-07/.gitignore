@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Дані (завеликі для GitHub)
+*.csv
+*.db
+
+# Службові файли
+.vscode/
+.DS_Store
